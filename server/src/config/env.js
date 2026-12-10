@@ -44,7 +44,7 @@ export const env = {
   },
   mailFrom:
     process.env.MAIL_FROM?.trim() ||
-    'Acticos Infotech LLP <no-reply@acticosinfotech.com>',
+    'Acticos Infotech <no-reply@acticosinfotech.com>',
   ownerEmail: process.env.OWNER_EMAIL?.trim() || 'sales@acticosinfotech.com',
   admin: {
     email: process.env.ADMIN_EMAIL?.trim() || 'admin@acticosinfotech.com',
