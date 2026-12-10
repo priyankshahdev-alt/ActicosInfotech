@@ -26,7 +26,7 @@
 		"CLIENT_ORIGIN": "https://acticosinfotech.com,https://www.acticosinfotech.com",
 		"MAIL_FROM": "no-reply@acticosinfotech.com",
 		"OWNER_EMAIL": "hello@acticosinfotech.com",
-		"ADMIN_EMAIL": "admin@acticosinfotech.com"
+		"ADMIN_EMAIL": "infotech@acticos.com"
 	},
 	"observability": {
 		"enabled": true

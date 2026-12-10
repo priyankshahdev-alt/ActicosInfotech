@@ -47,7 +47,7 @@ export const env = {
     'Acticos Infotech <no-reply@acticosinfotech.com>',
   ownerEmail: process.env.OWNER_EMAIL?.trim() || 'sales@acticosinfotech.com',
   admin: {
-    email: process.env.ADMIN_EMAIL?.trim() || 'admin@acticosinfotech.com',
+    email: process.env.ADMIN_EMAIL?.trim() || 'infotech@acticos.com',
     password: process.env.ADMIN_PASSWORD?.trim() || 'Acticos@2026',
     secret: process.env.ADMIN_SECRET?.trim() || 'acticos-admin-secret-key-2026',
   },
